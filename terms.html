@@ -686,17 +686,17 @@
 
       <h2 class="hero-title">Termos de Serviço</h2>
       <p class="hero-subtitle">
-        Leia atentamente as condições jurídicas que regem a instalação, o acesso, o uso do módulo de <strong>Glossários em Libras</strong>, os <strong>Anúncios Premiados opcionais (Google AdMob)</strong>, a assinatura opcional <strong>Glossários Premium</strong>, os pacotes criptografados <code>.lsb*</code>, a Transferência por Proximidade (Bluetooth) e a integração opcional com o <strong>Google Drive</strong> no aplicativo <strong>Agenda Libras</strong>.
+        Leia atentamente as condições jurídicas que regem a instalação, o acesso, o uso do módulo de <strong>Glossários em Libras</strong> (incluindo o recurso <strong>"Gravar tela"</strong>), os <strong>Anúncios Premiados opcionais (Google AdMob)</strong>, a assinatura opcional <strong>Glossários Premium</strong>, os pacotes criptografados <code>.lsb*</code>, a Transferência por Proximidade (Bluetooth) e a integração opcional com o <strong>Google Drive</strong> no aplicativo <strong>Agenda Libras</strong>.
       </p>
 
       <div class="meta-pills">
         <div class="meta-pill-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-          <span>Última atualização: 23 de Novembro de 2026</span>
+          <span>Última atualização: 03 de Dezembro de 2026</span>
         </div>
         <div class="meta-pill-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          <span>Versão: 2.1</span>
+          <span>Versão: 2.2</span>
         </div>
       </div>
     </div>
@@ -719,7 +719,7 @@
           <li><a href="#elegibilidade" class="toc-link">4. Elegibilidade e Idade</a></li>
           <li><a href="#google-drive" class="toc-link">5. Integração Google Drive</a></li>
           <li><a href="#isencao-linguistica" class="toc-link">6. Isenção Linguística</a></li>
-          <li><a href="#direitos-imagem" class="toc-link">7. Conteúdos, .lsb* e Bluetooth</a></li>
+          <li><a href="#direitos-imagem" class="toc-link">7. Gravar Tela, Direitos e .lsb*</a></li>
           <li><a href="#conduta-proibida" class="toc-link">8. Usos Proibidos</a></li>
           <li><a href="#propriedade-intelectual" class="toc-link">9. Propriedade Intelectual</a></li>
           <li><a href="#isencao-garantias" class="toc-link">10. Isenção e Garantias</a></li>
@@ -757,7 +757,7 @@
         <ul>
           <li><strong>Catálogo Visual de Contatos e Perfil Próprio:</strong> Cadastro e organização local (SQLite / Jetpack Room) de contatos e do perfil do usuário com dados de contato, fotografias e vídeos do "sinal de batismo" em Libras, incluindo remoção ou substituição de fundo de fotos processada <strong>100% localmente no dispositivo</strong> por meio do <em>ML Kit Selfie Segmentation</em>, sem envio de imagens a servidores externos.</li>
           <li><strong>Módulo de Glossários em Libras:</strong> Ferramenta para criação, edição e organização de múltiplos glossários temáticos, com múltiplas categorias, termos em português, notas e descrições contextuais e filtros avançados. Cada sinal admite <strong>múltiplos vídeos</strong> (para registrar variações regionais ou de contexto) e etiquetagem pelos <strong>parâmetros da Libras</strong>: <em>Configuração de Mão</em> (79 configurações), <em>Ponto de Articulação/Locação</em>, <em>Tipo de Movimento</em> e <em>Orientação da Palma</em>.</li>
-          <li><strong>Processamento Local de Vídeo:</strong> Gravação pela câmera do aparelho ou importação da galeria com recorte de tempo (duração máxima de <strong>5 segundos</strong>), rotação, compressão e transcodificação executadas localmente para o formato MP4 (H.264), sendo os vídeos do módulo de Glossários gravados e processados <strong>sem faixa de áudio</strong>.</li>
+          <li><strong>Processamento Local de Vídeo e Função "Gravar tela":</strong> Gravação pela câmera do aparelho, importação da galeria ou uso manual da opção <strong>"Gravar tela"</strong> ao cadastrar ou editar sinais em Libras no módulo de Glossários (iniciada 100% manualmente pelo usuário mediante confirmação no diálogo nativo de consentimento do Android, com notificação fixa persistente e botão flutuante "Parar" opcional). O recorte de tempo (duração máxima de <strong>5 segundos</strong>), o recorte de área da tela, a rotação, a compressão e a transcodificação para o formato MP4 (H.264) ocorrem <strong>100% localmente no dispositivo</strong>, capturando somente vídeo — sem microfone e sem áudio interno nos vídeos do módulo de Glossários (a faixa de áudio é removida na exportação) — com descarte automático dos arquivos temporários após o recorte, cancelamento ou saída do formulário sem salvar. Trata-se exclusivamente de uma ferramenta técnica destinada à organização pessoal e educacional do glossário individual de sinais em Libras do próprio usuário.</li>
           <li><strong>Modos de Armazenamento de Mídia:</strong> O usuário pode escolher, por sinal ou configuração, entre armazenamento <strong>Local</strong> (exclusivo no dispositivo), <strong>Nuvem</strong> (pasta oculta <code>appDataFolder</code> do Google Drive pessoal do usuário, com download sob demanda ou marcação para disponibilidade offline) ou <strong>Híbrido</strong> (cópia local mantida no aparelho e cópia de segurança na nuvem pessoal), bem como optar pelo backup em nuvem da agenda de contatos, perfil próprio, fotos e vídeos.</li>
           <li><strong>Exportação e Importação em Pacotes Criptografados (AES-256-GCM):</strong> O aplicativo gera e importa pacotes protegidos por criptografia <code>AES-256-GCM</code> nos formatos:
             <ul>
@@ -908,30 +908,44 @@
         </ul>
       </section>
 
-      <!-- 7. Direitos de Imagem, Pacotes .lsb*, Bluetooth e Proteção de Tela -->
+      <!-- 7. Direitos Autorais, Direito de Imagem, Recurso "Gravar tela", Pacotes .lsb* e Bluetooth -->
       <section id="direitos-imagem" class="section">
         <h3 class="section-title">
           <span class="section-title-icon">7</span>
-          Direitos de Imagem, Autorais, Pacotes <code>.lsb*</code>, Bluetooth e Limites de Bloqueio de Tela
+          Direitos Autorais, Direito de Imagem, Recurso "Gravar tela", Pacotes <code>.lsb*</code> e Bluetooth
         </h3>
         <div class="callout callout-warn">
           <div class="callout-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
           </div>
           <div class="callout-body">
-            <h4>Responsabilidade Exclusiva do Criador e Remetente do Conteúdo</h4>
+            <h4>Responsabilidade Exclusiva do Usuário Criador e Remetente do Conteúdo</h4>
             <p>
-              O usuário é legal, civil e penalmente responsável por todo e qualquer conteúdo que gravar, editar, processar, armazenar, sincronizar na nuvem pessoal ou compartilhar através do Agenda Libras.
+              O usuário é o único e integral responsável — nas esferas civil, penal e administrativa — por todo e qualquer conteúdo que gravar (pela câmera ou pela função <strong>"Gravar tela"</strong>), recortar, editar, processar, armazenar, importar, sincronizar na nuvem pessoal ou compartilhar através do Agenda Libras.
             </p>
           </div>
         </div>
-        <p>Você declara e concorda expressamente que:</p>
+        <p>Você declara, garante e concorda expressamente com o seguinte:</p>
         <ol>
           <li>
-            <strong>Autorizações de Imagem, Voz e Direitos Autorais:</strong> Possui todas as autorizações prévias, consentimentos válidos (inclusive de pais ou responsáveis legais, quando envolver menores) e direitos autorais referentes às pessoas, sinais, fotografias e vídeos que cadastrar, importar ou editar (inclusive com remoção/substituição de fundo local) no aplicativo.
+            <strong>Finalidade Exclusiva do Recurso "Gravar tela" (Uso Pessoal e Educacional):</strong> O recurso <strong>"Gravar tela"</strong> do módulo de Glossários é uma ferramenta técnica destinada exclusivamente à organização pessoal e educacional do glossário individual de sinais em Libras do próprio usuário, com gravação sempre iniciada manualmente mediante consentimento explícito no diálogo nativo do Android e processamento 100% local no dispositivo.
           </li>
           <li>
-            <strong>Ausência de Moderação Prévia e Extensão a Todos os Formatos e Canais:</strong> O desenvolvedor do Agenda Libras atua estritamente como fornecedor do software, <strong>não tendo acesso, custódia nem obrigação de moderação prévia</strong> sobre arquivos armazenados localmente, salvos na nuvem pessoal (<code>drive.appdata</code>) ou transferidos sob demanda nos formatos <span class="code-badge">.lsbcontact</span>, <span class="code-badge">.lsbsign</span>, <span class="code-badge">.lsbglossary</span>, <span class="code-badge">.lsbglossarybackup</span> e <span class="code-badge">.lsbbackup</span>, seja via <strong>Transferência Direta por Proximidade (Bluetooth)</strong>, seja via <strong>Android Sharesheet</strong> (WhatsApp, Telegram, e-mail, etc.).
+            <strong>Responsabilidade Exclusiva e Integral do Usuário:</strong> O usuário assume integral e exclusiva responsabilidade por todo conteúdo gravado, recortado, armazenado localmente, sincronizado em sua conta pessoal do Google Drive, importado ou compartilhado por meio do aplicativo, inclusive pela guarda de suas informações confidenciais durante capturas de tela.
+          </li>
+          <li>
+            <strong>Direitos Autorais, Direito de Imagem e Conteúdo de Terceiros (Lei nº 9.610/1998 – LDA, Código Civil e LGPD):</strong>
+            <ul>
+              <li>O <strong>Agenda Libras</strong> e seu proprietário/desenvolvedor <strong>não apoiam, não incentivam e proíbem expressamente</strong> a gravação não autorizada, a violação de direitos autorais (Lei nº 9.610/1998 — LDA), direitos de imagem, honra ou personalidade (Código Civil), privacidade e proteção de dados pessoais (LGPD), bem como a divulgação, reprodução ou redistribuição indevida de vídeos, aulas, transmissões ou conteúdos de terceiros.</li>
+              <li>O usuário declara e garante que somente gravará, recortará, importará, editará (inclusive com remoção/substituição de fundo local) ou utilizará conteúdos sobre os quais possua titularidade, autorização expressa e prévia (inclusive de pais ou responsáveis legais, quando envolver menores), licença válida ou amparo legal, comprometendo-se ainda a <strong>respeitar integralmente os termos de uso de outros aplicativos, sites e plataformas</strong>.</li>
+              <li>É expressamente proibido utilizar o recurso "Gravar tela" para contornar ou burlar proteções técnicas contra captura ou cópia (como conteúdos protegidos por DRM ou restrições de tela segura) ou para capturar dados privados e confidenciais de terceiros sem consentimento.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Ausência de Acesso, Curadoria, Hospedagem ou Moderação Prévia (Todos os Formatos e Canais):</strong> O proprietário/desenvolvedor do Agenda Libras atua estritamente como fornecedor do software local, <strong>não tendo acesso, hospedagem em servidores próprios, curadoria, monitoramento nem obrigação de moderação prévia</strong> sobre arquivos armazenados localmente, gravações de tela recortadas, backups salvos na nuvem pessoal (<code>drive.appdata</code>) ou pacotes transferidos sob demanda nos formatos <span class="code-badge">.lsbcontact</span>, <span class="code-badge">.lsbsign</span>, <span class="code-badge">.lsbglossary</span>, <span class="code-badge">.lsbglossarybackup</span> e <span class="code-badge">.lsbbackup</span>, seja via <strong>Transferência Direta por Proximidade (Bluetooth)</strong>, seja via <strong>Android Sharesheet</strong> (WhatsApp, Telegram, e-mail, etc.).
+          </li>
+          <li>
+            <strong>Isenção Total de Responsabilidade do Proprietário/Desenvolvedor e Obrigação de Indenizar:</strong> Por tratar-se de uma ferramenta técnica de processamento e armazenamento sob controle exclusivo do usuário — sem acesso, curadoria, hospedagem ou moderação prévia pelo desenvolvedor —, o proprietário/desenvolvedor do Agenda Libras <strong>não tem qualquer responsabilidade civil, penal ou administrativa</strong> por gravações, usos indevidos, exposições acidentais de dados na tela, compartilhamentos ou violações de direitos autorais, de imagem, de privacidade ou de termos de terceiros praticados pelos usuários. O usuário assume integralmente tal responsabilidade e obriga-se a <strong>indenizar, defender e manter isento</strong> o proprietário/desenvolvedor perante quaisquer reclamações, notificações, demandas judiciais, multas ou prejuízos decorrentes de reclamações de terceiros relacionadas ao seu uso do aplicativo.
           </li>
           <li>
             <strong>Limitações Técnicas de Bloqueio de Tela, Expiração e Restrição de Recompartilhamento:</strong> Quando o aplicativo disponibiliza opções de bloqueio de captura de tela (<em>screenshot/screen recording</em>), restrição de recompartilhamento ou prazo de expiração de visualização para conteúdos compartilhados, <strong>tais travas técnicas atuam exclusivamente dentro do ambiente do aplicativo Agenda Libras</strong>. Por limitações físicas e arquiteturais inerentes a qualquer software, o desenvolvedor <strong>não pode garantir nem impedir</strong> fotografias ou gravações de tela efetuadas com câmeras externas (outros celulares ou filmadoras), tampouco repasses ou cópias dos arquivos feitos pelo destinatário em aplicativos de terceiros antes da expiração ou importação.
@@ -947,7 +961,9 @@
         </h3>
         <p>É terminantemente proibido utilizar o Agenda Libras para:</p>
         <ul>
-          <li><strong>Abuso e Exploração Sexual Infantil (CSAE / CSAM):</strong> É expressamente proibida a criação, importação, armazenamento local ou em nuvem pessoal, ou transmissão por Bluetooth, Sharesheet ou por quaisquer pacotes <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> e <code>.lsbbackup</code> de material que envolva abuso ou exploração sexual de crianças ou adolescentes. Mantemos política de <strong>Tolerância Zero</strong> com encaminhamento imediato às autoridades competentes (consulte nossos <a href="seguranca-infantil.html" style="color: var(--primary); font-weight: 600; text-decoration: underline;">Padrões de Segurança Infantil</a>).</li>
+          <li><strong>Abuso e Exploração Sexual Infantil (CSAE / CSAM):</strong> É expressamente proibida a criação, gravação de tela, importação, armazenamento local ou em nuvem pessoal, ou transmissão por Bluetooth, Sharesheet ou por quaisquer pacotes <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> e <code>.lsbbackup</code> de material que envolva abuso ou exploração sexual de crianças ou adolescentes. Mantemos política de <strong>Tolerância Zero</strong> com encaminhamento imediato às autoridades competentes (consulte nossos <a href="seguranca-infantil.html" style="color: var(--primary); font-weight: 600; text-decoration: underline;">Padrões de Segurança Infantil</a>).</li>
+          <li><strong>Gravação Não Autorizada e Violação de Direitos de Terceiros:</strong> Utilizar o recurso <strong>"Gravar tela"</strong> ou qualquer funcionalidade do aplicativo para gravar, copiar, reproduzir, divulgar ou redistribuir sem autorização conteúdos protegidos por direitos autorais (Lei nº 9.610/1998 — LDA), direitos de imagem, honra ou privacidade de terceiros (Código Civil e LGPD), ou em violação aos termos de uso de outros aplicativos, sites e plataformas.</li>
+          <li><strong>Contorno de Proteções Técnicas (DRM) e Captura de Dados Confidenciais:</strong> Utilizar o recurso <strong>"Gravar tela"</strong> para tentar contornar, burlar ou violar proteções técnicas contra captura ou cópia (como conteúdos protegidos por <strong>DRM</strong> ou restrições de captura de tela de outros aplicativos), bem como capturar senhas, dados bancários, mensagens privadas ou quaisquer dados pessoais e confidenciais de terceiros sem consentimento expresso.</li>
           <li><strong>Discurso de Ódio, Assédio e Discriminação:</strong> Gravar ou disseminar ofensas, intimidações, calúnia, difamação, injúria ou discriminações de qualquer natureza.</li>
           <li><strong>Fraude Comercial, Publicitária e Adulteração Técnica:</strong> Fraudar o sistema de assinaturas da Google Play Store, automatizar cliques/visualizações ou burlar o mecanismo de Anúncios Premiados da Google AdMob, manipular o relógio do sistema ou tentar contornar as verificações de integridade e cofre criptografado local (<code>AndroidKeyStore</code>), bem como executar engenharia reversa ilícita ou sobrecarga abusiva das APIs integradas.</li>
           <li><strong>Práticas Ilícitas em Geral:</strong> Cometer qualquer conduta tipificada como crime, contravenção penal ou violação de direitos autorais e de privacidade pela legislação brasileira.</li>
@@ -981,7 +997,8 @@
         <ul>
           <li>Perdas de dados decorrentes de defeito físico, roubo, perda ou formatação do aparelho do usuário, exclusões acidentais, desinstalação sem realização prévia de backup (<code>.lsbbackup</code>, <code>.lsbglossarybackup</code> ou Google Drive) ou limitações/indisponibilidade da conta Google do usuário;</li>
           <li>Interrupções transitórias, ausência temporária de inventário de anúncios (<em>no-fill</em>) na rede Google AdMob, ofertas de anunciantes terceiros ou limitações de cota impostas pelas APIs do Google Cloud Drive, pela infraestrutura da Google Play Store e por operadoras de telecomunicações;</li>
-          <li>Uso indevido, divulgação não autorizada ou falhas de confidencialidade praticadas por destinatários de arquivos <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> ou <code>.lsbbackup</code> enviados por Bluetooth ou aplicativos terceiros.</li>
+          <li>Uso indevido, divulgação não autorizada ou falhas de confidencialidade praticadas por destinatários de arquivos <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> ou <code>.lsbbackup</code> enviados por Bluetooth ou aplicativos terceiros;</li>
+          <li>Quaisquer responsabilidades civis, penais ou administrativas decorrentes de gravações de tela (função <strong>"Gravar tela"</strong>), recortes, armazenamentos, exposições acidentais de dados sensíveis ou confidenciais na tela, compartilhamentos ou violações de direitos autorais (Lei nº 9.610/1998), direitos de imagem, privacidade (LGPD) ou termos de terceiros praticados pelos usuários, uma vez que o aplicativo opera sob controle exclusivo do usuário, sem acesso, curadoria, hospedagem ou moderação prévia pelo proprietário/desenvolvedor.</li>
         </ul>
       </section>
 

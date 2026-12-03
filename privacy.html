@@ -795,17 +795,17 @@
 
       <h2 class="hero-title">Política de Privacidade</h2>
       <p class="hero-subtitle">
-        Sua privacidade é nossa prioridade absoluta. Conheça detalhadamente como o <strong>Agenda Libras</strong> trata dados locais, processa mídias sem envio a servidores externos, gerencia permissões, realiza backups opcionais no <strong>Google Drive</strong> (<code>drive.appdata</code>), opera anúncios premiados opcionais via <strong>Google AdMob</strong>, processa assinaturas via <strong>Google Play Billing</strong> e protege pacotes <code>.lsb*</code> com criptografia <code>AES-256-GCM</code>.
+        Sua privacidade é nossa prioridade absoluta. Conheça detalhadamente como o <strong>Agenda Libras</strong> trata dados locais, processa mídias e gravações de tela localmente sem envio a servidores externos, gerencia permissões, realiza backups opcionais no <strong>Google Drive</strong> (<code>drive.appdata</code>), opera anúncios premiados opcionais via <strong>Google AdMob</strong>, processa assinaturas via <strong>Google Play Billing</strong> e protege pacotes <code>.lsb*</code> com criptografia <code>AES-256-GCM</code>.
       </p>
 
       <div class="meta-pills">
         <div class="meta-pill-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
-          <span>Última atualização: 23 de Novembro de 2026</span>
+          <span>Última atualização: 03 de Dezembro de 2026</span>
         </div>
         <div class="meta-pill-item">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-          <span>Versão do Documento: 3.1 (Glossários, Assinatura, AdMob &amp; Bluetooth)</span>
+          <span>Versão do Documento: 3.2 (Glossários, Gravação de Tela, Assinatura, AdMob &amp; Bluetooth)</span>
         </div>
       </div>
     </div>
@@ -825,7 +825,7 @@
           <li><a href="#introducao" class="toc-link">1. Visão Geral e Princípios</a></li>
           <li><a href="#dados-manipulados" class="toc-link">2. Dados Manipulados</a></li>
           <li><a href="#permissoes" class="toc-link">3. Permissões do Android</a></li>
-          <li><a href="#armazenamento-local" class="toc-link">4. Modos de Armazenamento e ML Kit</a></li>
+          <li><a href="#armazenamento-local" class="toc-link">4. Armazenamento, Gravação de Tela e ML Kit</a></li>
           <li><a href="#google-drive" class="toc-link">5. Integração com Google Drive</a></li>
           <li><a href="#assinatura-privacidade" class="toc-link">6. Assinatura Premium &amp; AdMob</a></li>
           <li><a href="#compartilhamento-lsb" class="toc-link">7. Pacotes .lsb* &amp; Bluetooth</a></li>
@@ -883,7 +883,7 @@
           <li><strong>Dados de Contatos e Perfil Próprio:</strong> Nome, apelido, números de telefone, endereços de e-mail, endereços postais, perfis de redes sociais e notas informadas pelo usuário.</li>
           <li><strong>Mídias de Contatos e Processamento de Imagem Local:</strong> Fotografias e vídeos curtos do "sinal de batismo" em Libras. A ferramenta opcional de remoção ou substituição de fundo de fotos utiliza o <strong>ML Kit Selfie Segmentation executado 100% localmente no dispositivo</strong> — nenhuma fotografia é enviada a servidores externos para processamento.</li>
           <li><strong>Glossários em Libras e Parâmetros Linguísticos:</strong> Múltiplos glossários temáticos, múltiplas categorias, termos em português, notas/descrições contextuais, filtros de busca, múltiplos vídeos por sinal (variações regionais ou de contexto) e etiquetagem pelos <strong>parâmetros da Libras</strong>: <em>Configuração de Mão</em> (79 configurações), <em>Ponto de Articulação/Locação</em>, <em>Tipo de Movimento</em> e <em>Orientação da Palma</em>.</li>
-          <li><strong>Vídeos Processados Localmente:</strong> Os vídeos gravados pela câmera ou importados da galeria passam por recorte de tempo (máximo de <strong>5 segundos</strong>), rotação, compressão e transcodificação local para MP4 (H.264), sendo os vídeos do módulo de Glossários gravados e processados <strong>sem faixa de áudio</strong>.</li>
+          <li><strong>Vídeos Processados Localmente:</strong> Os vídeos gravados pela câmera, importados da galeria ou capturados manualmente pela função <strong>"Gravar tela"</strong> no módulo de Glossários passam por recorte de tempo (máximo de <strong>5 segundos</strong>) e, no caso de gravação de tela, recorte de área da tela, além de rotação, compressão e transcodificação <strong>100% locais no dispositivo</strong> para MP4 (H.264). No módulo de Glossários, nenhuma gravação capta microfone ou mantém áudio interno (a faixa de áudio é removida na exportação), os arquivos brutos temporários são excluídos automaticamente após o recorte, cancelamento ou saída do formulário sem salvar, e nenhum vídeo gravado é enviado a servidores do desenvolvedor.</li>
           <li><strong>Dados de Autenticação Google (Opcional):</strong> Quando o usuário decide conectar sua conta Google para backup ou sincronização via <code>drive.appdata</code>, o app recebe da Google Identity Services um token OAuth 2.0 seguro e o endereço de e-mail da conta conectada apenas para identificar a sessão ativa na interface. Nenhuma senha de conta Google é acessada ou retida.</li>
           <li><strong>Dados da Assinatura "Glossários Premium" (Opcional):</strong> Caso o usuário contrate a assinatura via Google Play Store, o aplicativo recebe exclusivamente recibos digitais assinados da Google Play (<code>orderId</code>, <code>purchaseToken</code>, <code>basePlanId</code>, data da compra e status de renovação automática) e, caso o usuário conecte sua conta Google no app, pode enviar à Google Play um hash criptográfico irreversível (<code>SHA-256</code>) como identificador ofuscado de vínculo.</li>
           <li><strong>Dados Técnicos de Anúncios Premiados (Google AdMob — Opcional):</strong> Caso o usuário atinja o limite gratuito de 30 vídeos de sinais nos glossários e opte por assistir a um anúncio em vídeo premiado (<em>Rewarded Ad</em>) para liberar imediatamente a gravação ou importação de +1 vídeo (disponibilizado no Brasil), o SDK oficial <strong>Google Mobile Ads (AdMob)</strong> coleta e compartilha automaticamente com a Google dados técnicos do aparelho: Identificador de Publicidade do Android (<code>AAID</code>), endereço IP (para estimativa de localização aproximada, entrega regional e prevenção contra fraudes), interações com o anúncio exibido e diagnósticos de desempenho/falhas do SDK. <strong>Nenhum contato, foto, vídeo em Libras, glossário ou dado do Google Drive é compartilhado com a AdMob.</strong></li>
@@ -938,6 +938,33 @@
                 </td>
               </tr>
               <tr>
+                <td><span class="code-badge">FOREGROUND_SERVICE</span><br><span class="code-badge">FOREGROUND_SERVICE_MEDIA_PROJECTION</span></td>
+                <td>
+                  Utilizadas <strong>exclusivamente</strong> quando o usuário aciona manualmente a função <strong>"Gravar tela"</strong> ao cadastrar ou editar sinais em Libras no módulo de Glossários, mantendo ativo o serviço em primeiro plano de projeção de mídia apenas enquanto a captura de vídeo da tela está em curso.
+                </td>
+                <td>
+                  <strong>Opcional / Sob Demanda (Consentimento Nativo a Cada Gravação).</strong> A gravação é 100% iniciada manualmente pelo usuário mediante confirmação explícita no diálogo nativo de consentimento do Android a cada sessão — jamais ocorre de forma oculta ou automática em segundo plano. O serviço permanece ativo apenas durante a gravação e encerra-se imediatamente quando o usuário toca em parar. Captura somente vídeo da tela (sem áudio de microfone e sem áudio interno), com processamento local e exclusão automática dos arquivos brutos temporários.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="code-badge">POST_NOTIFICATIONS</span></td>
+                <td>
+                  Utilizada para exibir a <strong>notificação fixa/persistente obrigatória</strong> enquanto a gravação de tela no módulo de Glossários está em andamento, informando claramente que a gravação está ativa, permitindo encerrá-la a qualquer momento e acessar o editor de recorte.
+                </td>
+                <td>
+                  <strong>Opcional / Estritamente Operacional.</strong> Não é utilizada para anúncios, mensagens promocionais ou spam. Sem a permissão de sobreposição flutuante, a barra de notificações atua como controle principal para interromper a gravação.
+                </td>
+              </tr>
+              <tr>
+                <td><span class="code-badge">SYSTEM_ALERT_WINDOW</span></td>
+                <td>
+                  Permissão <em>"Aparecer sobre outros apps"</em> utilizada <strong>exclusivamente</strong> para exibir um botão flutuante <strong>"Parar"</strong> por cima de outros aplicativos durante uma gravação de tela iniciada manualmente no módulo de Glossários, facilitando o controle e o encerramento da gravação.
+                </td>
+                <td>
+                  <strong>Totalmente Opcional.</strong> O recurso "Gravar tela" funciona normalmente sem essa permissão por meio da barra de notificações. O aplicativo não lê, não monitora e não captura toques, senhas ou interações fora da gravação expressamente iniciada pelo usuário, removendo o botão flutuante assim que a gravação termina.
+                </td>
+              </tr>
+              <tr>
                 <td><span class="code-badge">BLUETOOTH</span><br><span class="code-badge">BLUETOOTH_ADMIN</span><br><span class="code-badge">BLUETOOTH_SCAN</span><br><span class="code-badge">BLUETOOTH_CONNECT</span><br><span class="code-badge">BLUETOOTH_ADVERTISE</span></td>
                 <td>
                   Utilizadas <strong>exclusivamente</strong> para descoberta, conexão e transmissão direta ponto a ponto na funcionalidade opcional de <strong>Transferência Direta por Proximidade (Bluetooth)</strong> entre dois dispositivos próximos que tenham o Agenda Libras instalado (ex.: troca de pacotes <code>.lsb*</code>).
@@ -984,7 +1011,7 @@
           <div class="callout-body">
             <h4>Esclarecimento Técnico sobre Áudio (<code>RECORD_AUDIO</code>)</h4>
             <p>
-              O aplicativo <strong>não declara e não solicita a permissão <span class="code-badge">RECORD_AUDIO</span></strong> no seu <code>AndroidManifest.xml</code>. Como a Libras é uma língua de modalidade visual-espacial, os vídeos do módulo de Glossários são gravados e transcodificados localmente para MP4 (H.264) <strong>sem faixa de áudio</strong>, protegendo a privacidade sonora do ambiente do usuário.
+              O aplicativo <strong>não declara e não solicita a permissão <span class="code-badge">RECORD_AUDIO</span></strong> no seu <code>AndroidManifest.xml</code>. Como a Libras é uma língua de modalidade visual-espacial, tanto os vídeos gravados pela câmera quanto as capturas realizadas pela função <strong>"Gravar tela"</strong> no módulo de Glossários captam exclusivamente vídeo — sem áudio de microfone e sem manutenção de áudio interno do sistema (a faixa de áudio é removida na exportação para MP4 H.264) — protegendo integralmente a privacidade sonora do usuário e do aparelho.
             </p>
           </div>
         </div>
@@ -1022,7 +1049,28 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
             </div>
             <h4>ML Kit & Transcodificação Local</h4>
-            <p>Remoção/substituição de fundo de fotos (<em>ML Kit Selfie Segmentation</em>) e recorte/rotação/transcodificação de vídeos (MP4 H.264 até 5s, sem áudio nos glossários) acontecem 100% no aparelho.</p>
+            <p>Remoção/substituição de fundo de fotos (<em>ML Kit Selfie Segmentation</em>) e recorte de tempo (até 5s), recorte de área da tela, rotação e transcodificação de vídeos (MP4 H.264, sem áudio nos glossários) acontecem 100% no aparelho.</p>
+          </div>
+        </div>
+
+        <h4 style="margin: 1.5rem 0 0.6rem; color: var(--text-primary); font-size: 1.08rem;">4.1. Gravação de Tela no Módulo de Glossários ("Gravar tela")</h4>
+        <ul>
+          <li><strong>Início 100% Manual e Consentimento Nativo:</strong> A opção <strong>"Gravar tela"</strong> é acionada exclusivamente de forma manual pelo usuário ao cadastrar ou editar sinais em Libras no módulo de Glossário, mediante confirmação explícita no diálogo nativo de consentimento do Android a cada gravação — jamais ocorre de maneira oculta, silenciosa ou automática em segundo plano.</li>
+          <li><strong>Serviço em Primeiro Plano, Notificação Fixa e Botão Flutuante Opcional:</strong> Durante a captura, o app executa um Serviço em Primeiro Plano de projeção de mídia (<span class="code-badge">FOREGROUND_SERVICE_MEDIA_PROJECTION</span>) acompanhado obrigatoriamente de notificação persistente (<span class="code-badge">POST_NOTIFICATIONS</span>) que informa que a gravação está ativa, permite encerrá-la a qualquer momento e dá acesso ao editor de recorte; ao tocar em parar, o serviço encerra-se imediatamente. O botão flutuante "Parar" (<span class="code-badge">SYSTEM_ALERT_WINDOW</span>) é totalmente opcional e, caso não seja autorizado, o recurso funciona normalmente pela barra de notificações.</li>
+          <li><strong>Somente Vídeo e Processamento 100% Local:</strong> A gravação captura apenas vídeo da tela (sem áudio de microfone e sem áudio interno; a faixa de áudio é removida na exportação). Tanto o recorte de tempo (até <strong>5 segundos</strong>) quanto o recorte de área da tela são processados integralmente no dispositivo do usuário.</li>
+          <li><strong>Descarte Automático de Arquivos Temporários:</strong> O arquivo bruto temporário é apagado automaticamente após o recorte ou cancelamento; caso o usuário saia do formulário sem salvar o sinal, o vídeo temporário também é descartado automaticamente.</li>
+          <li><strong>Armazenamento e Backup Opcional Sob Controle Exclusivo do Usuário:</strong> Os vídeos salvos ficam armazenados localmente no dispositivo e — <strong>apenas se o usuário tiver ativado voluntariamente</strong> o backup ou sincronização na nuvem do Glossário (modos Nuvem ou Híbrido) — são sincronizados exclusivamente para a pasta isolada <code>appDataFolder</code> da conta pessoal do Google Drive do próprio usuário. O desenvolvedor não coleta, não acessa, não monitora e não armazena nenhuma gravação de tela em servidores próprios.</li>
+        </ul>
+
+        <div class="callout callout-warn">
+          <div class="callout-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+          </div>
+          <div class="callout-body">
+            <h4>Recomendação de Privacidade ao Usar "Gravar tela"</h4>
+            <p>
+              Como a captura registra a área exibida na tela do dispositivo durante a gravação iniciada por você, tenha cuidado para <strong>não exibir informações sensíveis ou confidenciais</strong> enquanto grava — como senhas, códigos de verificação, dados bancários, mensagens privadas ou notificações pessoais. Antes de iniciar uma gravação de tela, recomendamos fechar conteúdos particulares e, se necessário, ativar o modo <em>"Não perturbe"</em> do Android para evitar que notificações pessoais apareçam na captura.
+            </p>
           </div>
         </div>
       </section>
@@ -1064,7 +1112,7 @@
             <strong>Quais arquivos podem ser enviados para o Google Drive (conforme escolha do usuário):</strong>
             Quando o usuário conecta sua conta Google e seleciona os modos <strong>Nuvem</strong>, <strong>Híbrido</strong> ou aciona o recurso de <strong>Backup em Nuvem</strong>, podem ser salvos exclusivamente na pasta <code>appDataFolder</code>:
             <ul>
-              <li><strong>Módulo de Glossários:</strong> arquivos de vídeo das variações de sinais (MP4/H.264 sem áudio, máx. 5 segundos) e metadados estruturados (glossários, categorias, termos, notas contextuais e parâmetros da Libras);</li>
+              <li><strong>Módulo de Glossários:</strong> arquivos de vídeo das variações de sinais (gravados pela câmera, importados da galeria ou recortados pela função "Gravar tela", em MP4/H.264 sem áudio, máx. 5 segundos) e metadados estruturados (glossários, categorias, termos, notas contextuais e parâmetros da Libras);</li>
               <li><strong>Agenda de Contatos e Perfil Próprio (conforme opção do usuário):</strong> arquivos de backup da agenda de contatos cadastrados, dados do perfil próprio do usuário, fotografias e vídeos de sinais vinculados aos contatos.</li>
             </ul>
           </li>
@@ -1207,10 +1255,10 @@
 
         <ol>
           <li>
-            <strong>Consentimento Prévio de Terceiros e Direito de Imagem:</strong> É responsabilidade única e exclusiva do usuário certificar-se de que possui autorização, consentimento e legitimidade prévia da pessoa filmada/fotografada para cadastrar seu sinal, aplicar edição local de fundo (ML Kit), armazenar em sua nuvem pessoal (<code>drive.appdata</code>) ou enviar a terceiros.
+            <strong>Consentimento Prévio de Terceiros, Direito de Imagem e Direitos Autorais:</strong> É responsabilidade única e exclusiva do usuário certificar-se de que possui titularidade, autorização expressa, licença ou legitimidade prévia (inclusive da pessoa filmada/fotografada ou de detentores de direitos autorais) para cadastrar sinais, importar mídias, capturar por meio da função <strong>"Gravar tela"</strong>, aplicar edição local de fundo (ML Kit), armazenar em sua nuvem pessoal (<code>drive.appdata</code>) ou enviar a terceiros, observando a legislação aplicável e os <a href="terms.html#direitos-imagem" style="color: var(--primary); font-weight: 600; text-decoration: underline;">Termos de Serviço</a>.
           </li>
           <li>
-            <strong>Ausência de Moderação Prévia:</strong> O desenvolvedor não tem acesso, custódia nem moderação prévia sobre contatos, glossários, backups na nuvem pessoal ou arquivos nos formatos <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> e <code>.lsbbackup</code> transferidos via Bluetooth ou Android Sharesheet.
+            <strong>Ausência de Moderação Prévia:</strong> O desenvolvedor não tem acesso, custódia, monitoramento nem moderação prévia sobre contatos, glossários, gravações de tela recortadas localmente, backups na nuvem pessoal ou arquivos nos formatos <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> e <code>.lsbbackup</code> transferidos via Bluetooth ou Android Sharesheet.
           </li>
           <li>
             <strong>Isenção Linguística e Pedagógica:</strong> Os termos, definições, parâmetros da Libras e vídeos dos glossários são criados/importados pelos usuários; o desenvolvedor não valida nem garante a correção linguística, gramatical, pedagógica ou regional dos sinais.
@@ -1225,7 +1273,7 @@
           Ausência de Servidores Proprietários, AdMob e Telemetria
         </h3>
         <ul>
-          <li><strong>Sem Backend Proprietário Central:</strong> O desenvolvedor não mantém servidor próprio de coleta, banco remoto ou espelhamento de contatos e glossários. Toda comunicação externa de rede ocorre estritamente com serviços oficiais da Google quando acionados pelo uso do aplicativo: API do Google Drive (<code>drive.appdata</code>, se o usuário conectar sua conta Google), Google Play Store (<code>Google Play Billing</code>, para assinaturas) e <strong>Google AdMob</strong> (exclusivamente para exibição de Anúncios Premiados solicitados pelo usuário).</li>
+          <li><strong>Sem Backend Proprietário Central:</strong> O desenvolvedor não mantém servidor próprio de coleta, banco remoto ou espelhamento de contatos e glossários — e <strong>não coleta, não acessa, não monitora e não armazena nenhuma gravação de tela</strong> realizada pelo usuário em servidores próprios. Toda comunicação externa de rede ocorre estritamente com serviços oficiais da Google quando acionados pelo uso do aplicativo: API do Google Drive (<code>drive.appdata</code>, se o usuário conectar sua conta Google), Google Play Store (<code>Google Play Billing</code>, para assinaturas) e <strong>Google AdMob</strong> (exclusivamente para exibição de Anúncios Premiados solicitados pelo usuário).</li>
           <li><strong>Não Comercialização de Contatos, Vídeos ou Glossários:</strong> O desenvolvedor jamais vende, aluga ou compartilha seus contatos pessoais, fotografias, vídeos em Libras ou glossários com corretores de dados (<em>data brokers</em>), agências ou redes de publicidade.</li>
           <li><strong>Escopo Restrito do SDK Google Mobile Ads (AdMob):</strong> O aplicativo não emprega rastreadores ocultos de terceiros, integrando unicamente o SDK oficial da Google AdMob para viabilizar os vídeos premiados opcionais descritos na Seção 6.2, permanecendo sob controle do usuário a redefinição ou exclusão do identificador publicitário (<code>AAID</code>) nas configurações do sistema Android.</li>
         </ul>
@@ -1242,6 +1290,7 @@
         </p>
         <ul>
           <li><strong>Exclusão Direta no App (Banco Local e Drive):</strong> Você pode editar ou excluir qualquer contato, foto, vídeo, variação de sinal ou glossário a qualquer momento pelo aplicativo. Ao excluir registros locais, eles são imediatamente removidos do banco Room; quando conectado ao Google Drive, a exclusão pode ser sincronizada para remover o arquivo correspondente na pasta <code>appDataFolder</code>.</li>
+          <li><strong>Descarte Automático de Gravações Temporárias de Tela:</strong> Na função <strong>"Gravar tela"</strong> do módulo Glossário, o arquivo bruto temporário é apagado automaticamente logo após a conclusão do recorte ou em caso de cancelamento; caso o usuário saia do formulário sem salvar o sinal, o vídeo temporário também é descartado automaticamente.</li>
           <li><strong>Cancelamento de Assinatura Não Exclui Vídeos:</strong> Caso o usuário cancele a assinatura <em>Glossários Premium</em> na Google Play Store, <strong>não há exclusão automática</strong> dos vídeos ou glossários já salvos; após o término do ciclo pago, os sinais existentes permanecem disponíveis para visualização dentro do app.</li>
           <li><strong>Exclusão Total pelo Sistema Android:</strong> Desinstalar o aplicativo ou acessar <em>Configurações do Android &gt; Aplicativos &gt; Agenda Libras &gt; Armazenamento &gt; Limpar Dados</em> apaga irreversivelmente o banco local, mídias locais, tokens OAuth locais e o cofre de assinatura do aparelho. Arquivos previamente enviados ao Google Drive permanecem sob controle do usuário na sua conta Google até que sejam excluídos pelo app ou gerenciados nas configurações de armazenamento do Google Drive.</li>
         </ul>
@@ -1281,7 +1330,7 @@
         </h3>
         <ul>
           <li><strong>Autonomia e Controle do Titular (Art. 18):</strong> Os direitos de acesso, correção, eliminação e portabilidade (inclusive via pacotes criptografados <code>.lsbbackup</code>, <code>.lsbglossarybackup</code>, <code>.lsbglossary</code>, <code>.lsbsign</code> e <code>.lsbcontact</code>) são exercidos diretamente pelo titular dentro do próprio aplicativo e sobre sua conta Google Drive.</li>
-          <li><strong>Finalidade, Adequação e Minimização:</strong> Toda permissão solicitada (inclusive Bluetooth e localização técnica exigida pelo Android para proximidade Bluetooth) limita-se estritamente à funcionalidade solicitada pelo usuário, sem coleta excessiva ou oculta.</li>
+          <li><strong>Finalidade, Adequação e Minimização:</strong> Toda permissão solicitada (inclusive projeção de tela em primeiro plano, notificação de gravação, sobreposição flutuante opcional, Bluetooth e localização técnica exigida pelo Android para proximidade Bluetooth) limita-se estritamente à funcionalidade solicitada pelo usuário, sem coleta excessiva ou oculta.</li>
         </ul>
       </section>
 
@@ -1295,7 +1344,7 @@
           <li><strong>Isolamento de Processos (Android Sandboxing):</strong> O sistema Android impede nativamente o acesso não autorizado de terceiros ao banco Room e aos diretórios privativos do app.</li>
           <li><strong>Criptografia AES-256-GCM em Pacotes e Cofre Local:</strong> Os formatos <code>.lsbcontact</code>, <code>.lsbsign</code>, <code>.lsbglossary</code>, <code>.lsbglossarybackup</code> e <code>.lsbbackup</code> são protegidos com <code>AES-256-GCM</code>, assim como o cofre de validação local da assinatura via <code>AndroidKeyStore</code>.</li>
           <li><strong>Criptografia em Trânsito (HTTPS/TLS):</strong> Toda comunicação com as APIs oficiais do Google Drive e da Google Play Store ocorre por canais criptografados seguros.</li>
-          <li><strong>Recomendações ao Usuário:</strong> Mantenha seu dispositivo protegido por senha, PIN ou biometria e habilite autenticação em duas etapas (2FA) na sua conta Google.</li>
+          <li><strong>Recomendações ao Usuário:</strong> Mantenha seu dispositivo protegido por senha, PIN ou biometria, habilite autenticação em duas etapas (2FA) na sua conta Google e evite manter senhas, dados bancários, mensagens privadas ou notificações confidenciais visíveis na tela ao utilizar a função "Gravar tela".</li>
         </ul>
       </section>
 
